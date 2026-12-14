@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Hermes local working state
+.hermes/
+
+# Generated local artifacts (recreated by scripts/generate.py)
+data/
+print-deck.md
